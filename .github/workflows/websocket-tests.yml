@@ -2,7 +2,7 @@ name: websocket-tests
 on: [push, pull_request]
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/setup-node@v1
         with:
